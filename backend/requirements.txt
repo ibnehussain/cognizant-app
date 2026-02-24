@@ -1,0 +1,12 @@
+flask==3.1.0
+flask-cors==5.0.0
+azure-cosmos==4.9.0
+azure-identity==1.19.0
+azure-storage-blob==12.23.0
+redis==5.0.0
+stripe==11.4.0
+python-jose[cryptography]==3.3.0
+bcrypt==4.2.0
+python-dotenv==1.0.1
+sendgrid==6.11.0
+gunicorn==23.0.0
